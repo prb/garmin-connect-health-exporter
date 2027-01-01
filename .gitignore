@@ -1,0 +1,22 @@
+# Local data and credentials
+data/
+scratch/
+.env
+.env.*
+*.secret
+*.key
+*.pem
+*.token
+
+# macOS
+.DS_Store
+
+# Python and tooling
+.venv/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.hypothesis/
+dist/
